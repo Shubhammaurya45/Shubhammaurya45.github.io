@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="bpTitle bpDesc">
+<title id="bpTitle">Building placement system</title>
+<desc id="bpDesc">A tile grid showing a valid green 2 by 2 tower placement, a red blocked placement, and the placement rules.</desc>
+<defs>
+  <linearGradient id="bpBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1020"/><stop offset="1" stop-color="#121a31"/></linearGradient>
+  <pattern id="bpDots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#25324f"/></pattern>
+  <pattern id="bpScan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity=".1"/></pattern>
+  <filter id="bpGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+<rect width="1200" height="675" fill="url(#bpBg)"/>
+<rect width="1200" height="675" fill="url(#bpDots)" opacity=".5"/>
+<text x="64" y="50" font-family="Consolas, monospace" font-size="15" font-weight="700" letter-spacing="3" fill="#c8ff3d">SYSTEM SPOTLIGHT // 02</text>
+<text x="64" y="103" font-family="Arial Black, Arial, sans-serif" font-size="48" font-weight="900" letter-spacing="-1" fill="#f5f2e8">BUILD PLACEMENT</text>
+<text x="66" y="133" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#9aa8c4">Snap. Validate. Confirm. Construct.</text>
+<rect x="650" y="52" width="112" height="30" rx="4" fill="#0e172a" stroke="#2a3854" stroke-width="1.5"/>
+<text x="706" y="72" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#8a9ab8">1 MENU</text>
+<path d="M764 67 h8 m-4 -3 l4 3 l-4 3" fill="none" stroke="#40506e" stroke-width="2"/>
+<rect x="774" y="52" width="112" height="30" rx="4" fill="#c8ff3d" stroke="#c8ff3d" stroke-width="1.5"/>
+<text x="830" y="72" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#0a1020">2 PLACEMENT</text>
+<path d="M888 67 h8 m-4 -3 l4 3 l-4 3" fill="none" stroke="#40506e" stroke-width="2"/>
+<rect x="898" y="52" width="112" height="30" rx="4" fill="#0e172a" stroke="#2a3854" stroke-width="1.5"/>
+<text x="954" y="72" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#8a9ab8">3 CONFIRM</text>
+<path d="M1012 67 h8 m-4 -3 l4 3 l-4 3" fill="none" stroke="#40506e" stroke-width="2"/>
+<rect x="1022" y="52" width="112" height="30" rx="4" fill="#0e172a" stroke="#2a3854" stroke-width="1.5"/>
+<text x="1078" y="72" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#8a9ab8">4 CONSTRUCTION</text>
+<rect x="82" y="196" width="72" height="72" rx="6" fill="#194231" stroke="#0c241d" stroke-width="2"/>
+<rect x="160" y="196" width="72" height="72" rx="6" fill="#1e4c38" stroke="#0c241d" stroke-width="2"/>
+<rect x="238" y="196" width="72" height="72" rx="6" fill="#194231" stroke="#0c241d" stroke-width="2"/>
+<rect x="316" y="196" width="72" height="72" rx="6" fill="#1e4c38" stroke="#0c241d" stroke-width="2"/>
+<rect x="394" y="196" width="72" height="72" rx="6" fill="#194231" stroke="#0c241d" stroke-width="2"/>
+<rect x="472" y="196" width="72" height="72" rx="6" fill="#1e4c38" stroke="#0c241d" stroke-width="2"/>
+<rect x="550" y="196" width="72" height="72" rx="6" fill="#194231" stroke="#0c241d" stroke-width="2"/>
+<rect x="628" y="196" width="72" height="72" rx="6" fill="#1e4c38" stroke="#0c241d" stroke-width="2"/>
+<rect x="82" y="274" width="72" height="72" rx="6" fill="#1e4c38" stroke="#0c241d" stroke-width="2"/>
+<rect x="160" y="274" width="72" height="72" rx="6" fill="#194231" stroke="#0c241d" stroke-width="2"/>
+<rect x="238" y="274" width="72" height="72" rx="6" fill="#1e4c38" stroke="#0c241d" stroke-width="2"/>
+<rect x="316" y="274" width="72" height="72" rx="6" fill="#194231" stroke="#0c241d" stroke-width="2"/>
+<rect x="394" y="274" width="72" height="72" rx="6" fill="#1e4c38" stroke="#0c241d" stroke-width="2"/>
+<rect x="472" y="274" width="72" height="72" rx="6" fill="#194231" stroke="#0c241d" stroke-width="2"/>
+<rect x="550" y="274" width="72" height="72" rx="6" fill="#1e4c38" stroke="#0c241d" stroke-width="2"/>
+<rect x="628" y="274" width="72" height="72" rx="6" fill="#194231" stroke="#0c241d" stroke-width="2"/>
+<rect x="82" y="352" width="72" height="72" rx="6" fill="#194231" stroke="#0c241d" stroke-width="2"/>
+<rect x="160" y="352" width="72" height="72" rx="6" fill="#1e4c38" stroke="#0c241d" stroke-width="2"/>
+<rect x="238" y="352" width="72" height="72" rx="6" fill="#194231" stroke="#0c241d" stroke-width="2"/>
+<rect x="316" y="352" width="72" height="72" rx="6" fill="#1e4c38" stroke="#0c241d" stroke-width="2"/>
+<rect x="394" y="352" width="72" height="72" rx="6" fill="#194231" stroke="#0c241d" stroke-width="2"/>
+<rect x="472" y="352" width="72" height="72" rx="6" fill="#1e4c38" stroke="#0c241d" stroke-width="2"/>
+<rect x="550" y="352" width="72" height="72" rx="6" fill="#194231" stroke="#0c241d" stroke-width="2"/>
+<rect x="628" y="352" width="72" height="72" rx="6" fill="#1e4c38" stroke="#0c241d" stroke-width="2"/>
+<rect x="82" y="430" width="72" height="72" rx="6" fill="#1e4c38" stroke="#0c241d" stroke-width="2"/>
+<rect x="160" y="430" width="72" height="72" rx="6" fill="#194231" stroke="#0c241d" stroke-width="2"/>
+<rect x="238" y="430" width="72" height="72" rx="6" fill="#1e4c38" stroke="#0c241d" stroke-width="2"/>
+<rect x="316" y="430" width="72" height="72" rx="6" fill="#194231" stroke="#0c241d" stroke-width="2"/>
+<rect x="394" y="430" width="72" height="72" rx="6" fill="#1e4c38" stroke="#0c241d" stroke-width="2"/>
+<rect x="472" y="430" width="72" height="72" rx="6" fill="#194231" stroke="#0c241d" stroke-width="2"/>
+<rect x="550" y="430" width="72" height="72" rx="6" fill="#1e4c38" stroke="#0c241d" stroke-width="2"/>
+<rect x="628" y="430" width="72" height="72" rx="6" fill="#194231" stroke="#0c241d" stroke-width="2"/>
+<rect x="82" y="508" width="72" height="72" rx="6" fill="#194231" stroke="#0c241d" stroke-width="2"/>
+<rect x="160" y="508" width="72" height="72" rx="6" fill="#1e4c38" stroke="#0c241d" stroke-width="2"/>
+<rect x="238" y="508" width="72" height="72" rx="6" fill="#194231" stroke="#0c241d" stroke-width="2"/>
+<rect x="316" y="508" width="72" height="72" rx="6" fill="#1e4c38" stroke="#0c241d" stroke-width="2"/>
+<rect x="394" y="508" width="72" height="72" rx="6" fill="#194231" stroke="#0c241d" stroke-width="2"/>
+<rect x="472" y="508" width="72" height="72" rx="6" fill="#1e4c38" stroke="#0c241d" stroke-width="2"/>
+<rect x="550" y="508" width="72" height="72" rx="6" fill="#194231" stroke="#0c241d" stroke-width="2"/>
+<rect x="628" y="508" width="72" height="72" rx="6" fill="#1e4c38" stroke="#0c241d" stroke-width="2"/>
+<path d="M102 228 v-8 m0 8 l-5 -6 m5 6 l5 -7 m-5 3 v-6" fill="none" stroke="#3f8757" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M258 228 v-8 m0 8 l-5 -6 m5 6 l5 -7 m-5 3 v-6" fill="none" stroke="#3f8757" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M648 228 v-8 m0 8 l-5 -6 m5 6 l5 -7 m-5 3 v-6" fill="none" stroke="#3f8757" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M102 540 v-8 m0 8 l-5 -6 m5 6 l5 -7 m-5 3 v-6" fill="none" stroke="#3f8757" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M336 540 v-8 m0 8 l-5 -6 m5 6 l5 -7 m-5 3 v-6" fill="none" stroke="#3f8757" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M648 462 v-8 m0 8 l-5 -6 m5 6 l5 -7 m-5 3 v-6" fill="none" stroke="#3f8757" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M180 306 v-8 m0 8 l-5 -6 m5 6 l5 -7 m-5 3 v-6" fill="none" stroke="#3f8757" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M648 540 v-8 m0 8 l-5 -6 m5 6 l5 -7 m-5 3 v-6" fill="none" stroke="#3f8757" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="586" cy="320" r="18" fill="#6b768f" stroke="#0a1020" stroke-width="3"/><circle cx="580" cy="314" r="8" fill="#91a0bd"/>
+<path d="M598 298 l12 -20 l12 20 Z" fill="#4d7a35" stroke="#0a1020" stroke-width="3"/><rect x="606" y="298" width="8" height="20" fill="#3a2217" stroke="#0a1020" stroke-width="2.5"/>
+<circle cx="202" cy="474" r="17" fill="#5d6882" stroke="#0a1020" stroke-width="3"/><circle cx="196" cy="468" r="7" fill="#8796b4"/>
+<rect x="86" y="278" width="142" height="142" rx="12" fill="#10233b" stroke="#5aa9ff" stroke-width="2.5"/>
+<rect x="120" y="312" width="74" height="96" rx="6" fill="#3d4b68" stroke="#0a1020" stroke-width="4"/>
+<polygon points="106,322 157,280 208,322" fill="#3f95e6" stroke="#0a1020" stroke-width="4" stroke-linejoin="round"/>
+<rect x="150" y="350" width="14" height="26" rx="7" fill="#ffcf6b"/>
+<rect x="102" y="404" width="106" height="8" rx="3" fill="#22314a"/>
+<rect x="92" y="176" width="118" height="22" rx="3" fill="#0a1020"/><text x="100" y="192" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#5aa9ff">BUILT // TOWER</text>
+<rect x="316" y="274" width="150" height="150" rx="12" fill="#c8ff3d" opacity=".18" filter="url(#bpGlow)"/>
+<rect x="316" y="274" width="150" height="150" rx="10" fill="#c8ff3d" fill-opacity=".16" stroke="#c8ff3d" stroke-width="4"/>
+<path d="M357 373 L367 373 L367 391 L415 391 L415 373 L425 373 M357 373 L391 337 L425 373 M387 391 L387 407 L395 407 L395 391" fill="#c8ff3d" fill-opacity=".25" stroke="#c8ff3d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="435" cy="272" r="16" fill="#c8ff3d" stroke="#0a1020" stroke-width="3"/><path d="M427 272 l6 6 l11 -13" fill="none" stroke="#0a1020" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="318" y="242" width="122" height="24" rx="3" fill="#c8ff3d"/><text x="326" y="259" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#0a1020">VALID // 2x2</text>
+<rect x="472" y="196" width="150" height="150" rx="10" fill="#ff4d6d" fill-opacity="0.20" stroke="#ff5c7a" stroke-width="4" stroke-dasharray="12 8"/>
+<circle cx="550" cy="292" r="18" fill="#6b768f" stroke="#0a1020" stroke-width="3"/><circle cx="544" cy="286" r="8" fill="#91a0bd"/>
+<path d="M568 262 l12 -20 l12 20 Z" fill="#4d7a35" stroke="#0a1020" stroke-width="3"/><rect x="576" y="262" width="8" height="20" fill="#3a2217" stroke="#0a1020" stroke-width="2.5"/>
+<circle cx="547" cy="255" r="22" fill="#ff5c7a" stroke="#0a1020" stroke-width="3"/><path d="M538 246 l18 18 m0 -18 l-18 18" stroke="#0a1020" stroke-width="5" stroke-linecap="round"/>
+<rect x="506" y="350" width="142" height="24" rx="3" fill="#ff5c7a"/><text x="514" y="367" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#0a1020">BLOCKED // ROCK</text>
+<path d="M466 424 l0 32 l8 -8 l6 14 l7 -3 l-6 -13 l12 0 Z" fill="#f5f2e8" stroke="#0a1020" stroke-width="3" stroke-linejoin="round"/>
+<rect x="62" y="158" width="680" height="474" rx="18" fill="none" stroke="#2a3854" stroke-width="2"/>
+<rect x="80" y="164" width="166" height="22" rx="3" fill="#0e172a" stroke="#2a3854" stroke-width="1.5"/><text x="90" y="180" font-family="Consolas, monospace" font-size="11" fill="#9aa8c4">PLACEMENT GRID // 8 x 5</text>
+<rect x="766" y="158" width="378" height="474" rx="16" fill="#0e172a" stroke="#2a3854" stroke-width="1.5"/>
+<text x="792" y="194" font-family="Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#5de4ff">WHAT THE SYSTEM CHECKS</text>
+<line x1="792" y1="208" x2="1118" y2="208" stroke="#2a3854" stroke-width="1.5"/>
+<rect x="792" y="230" width="26" height="26" rx="6" fill="#c8ff3d"/>
+<path d="M798 243 l5 5 l9 -11" fill="none" stroke="#0a1020" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="832" y="248" font-family="Arial Black, Arial, sans-serif" font-size="15" fill="#f5f2e8">CENTER-ANCHORED SNAP</text>
+<text x="832" y="270" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" fill="#9aa8c4">Locks to the tile under the cursor</text>
+<text x="832" y="290" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" fill="#9aa8c4">with multi-cell footprints.</text>
+<rect x="792" y="328" width="26" height="26" rx="6" fill="#5de4ff"/>
+<path d="M798 341 l5 5 l9 -11" fill="none" stroke="#0a1020" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="832" y="346" font-family="Arial Black, Arial, sans-serif" font-size="15" fill="#f5f2e8">LIVE VALIDITY</text>
+<text x="832" y="368" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" fill="#9aa8c4">Every covered cell is checked live:</text>
+<text x="832" y="388" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" fill="#9aa8c4">green = valid, red = blocked.</text>
+<rect x="792" y="426" width="26" height="26" rx="6" fill="#ff8a3d"/>
+<path d="M798 439 l5 5 l9 -11" fill="none" stroke="#0a1020" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="832" y="444" font-family="Arial Black, Arial, sans-serif" font-size="15" fill="#f5f2e8">CONFIRM + CONSTRUCT</text>
+<text x="832" y="466" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" fill="#9aa8c4">Confirm the ghost, run the build</text>
+<text x="832" y="486" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" fill="#9aa8c4">timer, then the tower goes live.</text>
+<line x1="792" y1="528" x2="1118" y2="528" stroke="#2a3854" stroke-width="1.5"/>
+<text x="792" y="558" font-family="Consolas, monospace" font-size="12" fill="#6f7f9d">IN PROGRESS // TOWER BUILD</text>
+<rect x="792" y="572" width="326" height="16" rx="8" fill="#0a1120" stroke="#243250" stroke-width="1.5"/>
+<rect x="794" y="574" width="214" height="12" rx="6" fill="#ff8a3d"/>
+<text x="1118" y="585" text-anchor="end" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#ff8a3d">66%</text>
+<text x="792" y="616" font-family="Consolas, monospace" font-size="11" fill="#c8ff3d">BUILDING / PLACEMENT / VALIDATION / TIMER</text>
+<rect width="1200" height="675" fill="url(#bpScan)"/>
+<rect x="16" y="16" width="1168" height="643" fill="none" stroke="#c8ff3d" stroke-opacity=".35" stroke-width="2"/>
+<g fill="none" stroke="#c8ff3d" stroke-width="4"><polyline points="16,46 16,16 46,16"/><polyline points="1154,16 1184,16 1184,46"/><polyline points="1184,629 1184,659 1154,659"/><polyline points="46,659 16,659 16,629"/></g>
+</svg>
